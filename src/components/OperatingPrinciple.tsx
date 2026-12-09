@@ -20,11 +20,12 @@ export function OperatingPrinciple() {
 
           <div className="flex flex-col gap-2 border-l-[3px] border-l-accent bg-ground px-6 py-5">
             <p className="font-display text-lg font-bold leading-snug text-ink">
-              Ennakoiva kunnossapito säästää jopa 80 % korjauskustannuksista
+              Kartoituksesta toimivaan ennakkohuoltosuunnitelmaan
             </p>
             <p className="text-[0.84375rem] leading-relaxed text-slate">
-              Muuntajan vaihtaminen hätätilassa kestää viikkoja. Suunniteltu
-              määräaikaishuolto vie vain 4–8 tuntia.
+              Turvallisuusanalyysi, elinkaarianalyysi ja kriittisyyskartoitus
+              antavat selkeän kuvan laitteiston nykytilasta ja auttavat
+              ajoittamaan huollot hallitusti.
             </p>
           </div>
         </div>

@@ -62,9 +62,8 @@ export function ContactRfq({
               Pyydä kartoitus tai sovi huoltoajankohta
             </h2>
             <p className="max-w-[52ch] text-[0.96875rem] leading-relaxed text-slate">
-              Vastaamme yhteydenottoihin viimeistään seuraavana arkipäivänä.
-              Kiireellisissä vikatilanteissa päivystyksemme palvelee ympäri
-              vuorokauden.
+              Ota yhteyttä lomakkeella tai suoraan vastuuhenkilöihimme.
+              Palvelemme ma–pe klo 8–18 ja la klo 10–16.
             </p>
           </div>
 
@@ -115,10 +114,11 @@ export function ContactRfq({
                 Tarjouspyyntö vastaanotettu
               </h3>
               <p className="text-sm leading-relaxed text-ink-secondary">
-                Kiitos, {form.name} ({form.company}). Palaamme asiaan
-                viimeistään seuraavana arkipäivänä numerosta{' '}
-                <span className="font-mono">044 435 0401</span> tai osoitteesta{' '}
-                info@zennez.fi. Valitut palvelut:{' '}
+                Kiitos, {form.name} ({form.company}). Viestisi on vastaanotettu
+                ja palaamme asiaan mahdollisimman pian. Voit halutessasi soittaa
+                myös suoraan numeroon{' '}
+                <span className="font-mono">044 435 0401</span>. Valitut
+                palvelut:{' '}
                 {selectedServices.length > 0
                   ? selectedServices.join(', ')
                   : 'Yleinen kartoitus'}

@@ -42,27 +42,27 @@ export const NAV_ITEMS = [
 export const LIFECYCLE_STEPS: LifecycleStep[] = [
   {
     num: '01',
-    title: 'Kartoitus ja öljydiagnostiikka',
+    title: 'Kartoitus ja muuntajaöljyanalyysi',
     description:
-      'Selvitämme muuntajan sisäisen tilan DGA-analyysillä ilman laitteiston purkamista tai katkoa.',
+      'Öljyanalyysi antaa kattavasti tietoa muuntajan sisäisestä tilasta ja auttaa havaitsemaan alkavat vikaantumiset varhaisessa vaiheessa.',
     procedureDetail:
-      'Öljynäyte otetaan muuntajan ollessa normaalissa käytössä. Laboratorion kaasuerittely paljastaa alkavat lämpö- ja purkausviat ennen katkon suunnittelua.',
+      'Öljyanalyysin ja laitekartoituksen perusteella arvioidaan muuntajan kunto ja käyttöikä sekä suunnitellaan ennakkohuollon laajuus yhdessä asiakkaan kanssa.',
   },
   {
     num: '02',
     title: 'Muuntamohuolto sovitun katkon aikana',
     description:
-      'Kiskostojen ja erottimien huollot, puhdistus, momenttikiristykset ja maadoitusmittaukset.',
+      'Huollamme muuntamon sähkönjakelulaitteistot yhden käyttökatkon aikana yhdessä sovitussa laajuudessa.',
     procedureDetail:
-      'Laadimme SFS 6002 -mukaisen turvallistamissuunnitelman etukäteen. Kaikki kojeisto-, erotin- ja katkaisijahuollot tehdään samassa 4–8 tunnin seisokissa.',
+      'Asiakkaan kanssa suunnitellaan yhdessä muuntamohuollon laajuus ja tarkka käyttökatkon pituus. Samassa katkosikkunassa tehdään kytkinlaite-, katkaisija- ja maadoitusmittaustyöt.',
   },
   {
     num: '03',
     title: 'Suojareleiden koestus ja pöytäkirjat',
     description:
-      'Toiminnan varmistus toisiokoestuksella sekä virallinen tarkastusraportti vakuutusyhtiölle.',
+      'Koestamme suojareleet merkkiriippumattomasti ja toimitamme jokaisesta laitteesta selkeän kuntopöytäkirjan.',
     procedureDetail:
-      'Koestamme sähkömekaaniset ja numeeriset suojareleet laukaisuketjuineen ja toimitamme allekirjoitetut pöytäkirjat viranomais- ja vakuutustarpeisiin.',
+      'Koestamme ensiöreleet, sähkömekaaniset ja uudemman sukupolven numeeriset suojareleet. Jokaisesta laitteesta ja mittauksesta toimitetaan pöytäkirja tuleviin määräaikaistarkastuksiin.',
   },
 ];
 
@@ -102,25 +102,25 @@ export const DIAGNOSTIC_ITEMS: DiagnosticItem[] = [
     tag: '20 kV ja PJ katkaisijat',
     name: 'Merkkiriippumaton katkaisijahuolto',
     description:
-      'Tyhjiö-, SF6- ja ilmakatkaisijoiden mekaaninen huolto, kärkivälimittaukset ja laukaisutestaukset. Kattava kunto- ja suosituspöytäkirja.',
+      'Varmistamme katkaisijoiden toiminnan merkkiriippumattomasti keskijännite- ja pienjännitetasossa. Jokaisesta huolletusta katkaisijasta toimitetaan kattava kunto- ja suosituspöytäkirja.',
   },
   {
     tag: 'Käynninaikainen mittaus',
-    name: 'Lämpökamerakuvaukset',
+    name: 'Lämpökuvaus',
     description:
-      'Laitteiston lämpötilojen seuranta täydessä kuormassa ilman tuotantokatkoa. Löytää löystyneet liitokset ja ylikuumentuvat kojeet.',
+      'Luotettava tapa seurata sähkölaitteiden, liitospintojen, kaapeleiden ja kaapelipäätteiden kuntoa kaikilla jännitetasoilla. Raportti sisältää havaitut vikakohteet, syyt ja toimenpide-ehdotukset.',
   },
   {
     tag: 'Verkkoanalytiikka',
     name: 'Sähkönlaadun mittaus',
     description:
-      'Yliaaltojen (THD), jännitevaihteluiden ja loistehon kartoitus. Oikein mitoitettu kompensointi estää sakkomaksut ja muuntajien ylikuumenemisen.',
+      'Selvitämme loistehomäärän, kompensoinnin tarpeen, kuormitustason, jännitetasot, yliaallot sekä verkossa esiintyvät häiriöt ja laadimme korjaavat toimenpidesuositukset.',
   },
   {
     tag: '20 kV kaapeloinnit',
     name: 'Keskijännitepäätteet ja jatkokset',
     description:
-      'Keskijännitekaapeleiden päätteet, jatkokset, vaihdot ja eristysvastusmittaukset vaativissa teollisuusympäristöissä.',
+      'Toteutamme 20 kV kaapelipäätteet, kaapelijatkokset, kaapelointityöt sekä kojeistojen, muuntajien ja pienjännitekeskusten uusinta- ja asennustyöt vaativiinkin kohteisiin.',
   },
 ];
 
@@ -128,17 +128,17 @@ export const PRINCIPLES: PrincipleItem[] = [
   {
     name: 'Yhden katkon taktiikka',
     description:
-      'Huollamme muuntamon kojeistot, kiskostot, erottimet ja suojalaitteet samanaikaisesti. Tuotantoseisokin kesto minimoidaan tarkasti sovittuun aikaikkunaan.',
+      'Muuntamohuollossa pyrimme huoltamaan kaikki sähkönjakelulaitteistot yhden käyttökatkon aikana. Huollon laajuus ja tarkka käyttökatkon pituus suunnitellaan yhdessä asiakkaan kanssa.',
   },
   {
     name: 'Öljyanalyysin ennakointi',
     description:
-      'DGA-kaasuerittely paljastaa muuntajan sisäiset mikroskooppiset lämpenemiset, purkaukset ja kosteusriskit vuosia ennen kriittistä oikosulkua.',
+      'Muuntajaöljyanalyysillä saadaan kattavasti tietoa muuntajan sisäisestä tilasta ja havaitaan alkavat vikaantumiset ajoissa, jolloin kaasutuksesta johtuvat käyttökatkot minimoidaan.',
   },
   {
-    name: 'Viranomais- ja Tukes-valmius',
+    name: 'Selkeä dokumentointi tarkastuksiin',
     description:
-      'Täytä sähköturvallisuuslain ja SFS 6002 -standardin vaatimukset. Toimitamme kattavat ja viralliset tarkastuspöytäkirjat vakuutusyhtiöitä varten.',
+      'Jokaisesta huolletusta laitteesta, suojarelekoestuksesta ja maadoitusmittauksesta toimitetaan kattava pöytäkirja tulevia määräaikaistarkastuksia ja kunnossapidon suunnittelua varten.',
   },
 ];
 

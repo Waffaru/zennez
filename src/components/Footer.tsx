@@ -46,21 +46,19 @@ export function Footer() {
 
           <div className="flex flex-col gap-3 lg:col-span-3">
             <h2 className="font-display text-sm font-bold text-white">
-              Toimipisteet
+              Yhteystiedot
             </h2>
             <div className="flex flex-col gap-3 text-[0.8125rem]">
               <div className="flex flex-col gap-0.5">
-                <span className="font-semibold text-white">
-                  Käyntiosoite ja huoltoverstas
-                </span>
+                <span className="font-semibold text-white">Osoite</span>
                 <span className="text-dark-subtle">
-                  Vaittintie 15 B 2, 33960 Pirkkala
+                  Sastamalantie 2672, 38420 Sastamala
                 </span>
               </div>
               <div className="flex flex-col gap-0.5">
-                <span className="font-semibold text-white">Postiosoite</span>
+                <span className="font-semibold text-white">Aukioloajat</span>
                 <span className="text-dark-subtle">
-                  Sastamalantie 2672, 38420 Sastamala
+                  Ma–Pe 8.00–18.00, La 10.00–16.00, Su suljettu
                 </span>
               </div>
             </div>
@@ -70,7 +68,7 @@ export function Footer() {
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-dark-hairline pt-5 text-xs text-dark-caption">
           <span>© 2026 Zennez Group Oy. Kaikki oikeudet pidätetään.</span>
           <span>
-            SFS 6002 -standardoitu sähköturvallisuus ja laadunvarmistus
+            Sähkönjakelulaitteiston huolto, ylläpito ja asiantuntijatyöt
           </span>
         </div>
       </div>

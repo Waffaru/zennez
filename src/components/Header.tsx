@@ -15,16 +15,18 @@ export function Header({ onRequestSurvey }: HeaderProps) {
       <div className="w-full bg-dark-surface text-dark-muted">
         <div className="flex w-full items-center justify-between gap-4 px-5 py-2 text-xs sm:px-8 lg:px-12 xl:px-16 2xl:px-24">
           <p className="hidden truncate md:block">
-            Sähkönjakelun elinkaaripalvelut Pirkkalasta ja Sastamalasta koko Suomeen
+            Sähkönjakelulaitteiston huolto ja ylläpito
           </p>
           <div className="flex w-full items-center justify-between gap-4 md:w-auto md:justify-end md:gap-6">
+            <span className="hidden whitespace-nowrap text-dark-subtle sm:inline">
+              Ma–Pe 8–18, La 10–16
+            </span>
             <a
-              href="tel:+358444350400"
+              href="tel:+358444350401"
               className="whitespace-nowrap transition-colors hover:text-white"
             >
-              Päivystys 24/7{' '}
               <span className="font-mono font-semibold text-white">
-                044 435 0400
+                044 435 0401
               </span>
             </a>
             <a
@@ -133,12 +135,12 @@ export function Header({ onRequestSurvey }: HeaderProps) {
                   Pyydä kartoitus
                 </button>
                 <a
-                  href="tel:+358444350400"
+                  href="tel:+358444350401"
                   className="text-center text-xs text-slate"
                 >
-                  Päivystys 24/7:{' '}
+                  Ma–Pe 8–18, La 10–16:{' '}
                   <span className="font-mono font-semibold text-ink">
-                    044 435 0400
+                    044 435 0401
                   </span>
                 </a>
               </div>

@@ -42,19 +42,19 @@ export function Hero({ onRequestPlan, onOpenProcedure }: HeroProps) {
 
           <ul
             className="grid grid-cols-1 gap-x-8 gap-y-3 border-t border-hairline pt-6 sm:grid-cols-2"
-            aria-label="Keskeiset vaatimukset"
+            aria-label="Keskeiset vahvuudet"
           >
             <li className="flex items-center gap-2 text-sm font-medium text-ink-secondary">
               <Check className="h-4 w-4 shrink-0 text-accent" strokeWidth={2.5} />
-              <span>Yhden käyttökatkon huolto</span>
+              <span>Yhden käyttökatkon muuntamohuolto</span>
             </li>
             <li className="flex items-center gap-2 text-sm font-medium text-ink-secondary">
               <Check className="h-4 w-4 shrink-0 text-accent" strokeWidth={2.5} />
-              <span>SFS 6002 -standardoitu</span>
+              <span>SETI-akkreditoitu SFS 6002 -koulutus</span>
             </li>
             <li className="flex items-center gap-2 text-sm font-medium text-ink-secondary">
               <Check className="h-4 w-4 shrink-0 text-accent" strokeWidth={2.5} />
-              <span>Viralliset tarkastuspöytäkirjat</span>
+              <span>Kattavat tarkastus- ja koestuspöytäkirjat</span>
             </li>
             <li className="flex items-center gap-2 text-sm font-medium text-ink-secondary">
               <Check className="h-4 w-4 shrink-0 text-accent" strokeWidth={2.5} />
@@ -107,7 +107,7 @@ export function Hero({ onRequestPlan, onOpenProcedure }: HeroProps) {
           </ol>
 
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-hairline-soft bg-surface-subtle px-5 py-3.5 text-xs text-slate sm:px-7">
-            <span>Turvallistamissuunnitelma sisältyy huoltoon</span>
+            <span>Turvallisuusanalyysit ja ennakkohuoltosuunnitelmat</span>
             <button
               type="button"
               onClick={onOpenProcedure}

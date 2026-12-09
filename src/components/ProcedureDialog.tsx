@@ -24,7 +24,7 @@ export function ProcedureDialog({
           <div className="flex items-start justify-between gap-4">
             <div className="flex flex-col gap-1">
               <span className="text-xs font-semibold text-accent">
-                SFS 6002 -mukainen ennakkohuolto
+                Ennakkohuollon kulku
               </span>
               <Dialog.Title className="font-display text-xl font-bold text-ink">
                 Yhden käyttökatkon menettelytapa

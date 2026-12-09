@@ -28,7 +28,7 @@ export function StatutoryDiagnostics({
               Merkkiriippumaton huolto
             </span>
             <span className="font-display text-sm font-semibold text-ink">
-              ABB, Schneider, Siemens, Alstom, Areva
+              Keskijännite- ja pienjännitelaitteistot
             </span>
           </div>
         </div>
@@ -39,15 +39,15 @@ export function StatutoryDiagnostics({
               Ulkoista käytönjohtajan lakisääteinen vastuu Zennezille
             </h3>
             <p className="text-[0.9375rem] leading-relaxed text-dark-muted">
-              Sähköturvallisuuslaki edellyttää nimettyä sähkölaitteiston
-              käytönjohtajaa. Zennez ottaa kokonaisvastuun laitteiston
-              turvallisuudesta, lakisääteisistä määräaikaistarkastuksista,
-              huoltosuunnitelmista ja Tukes-ilmoituksista.
+              Käytönjohtosopimuksella huolehdimme, että käytönjohtokohteidemme
+              sähkölaitteistot ovat lakien ja asetusten mukaisia. Kannamme
+              vastuun sähkölaitteistojen käynninaikaisesta tarkastuksesta ja
+              tuemme huollon ja kunnossapidon suunnittelussa.
             </p>
             <ul className="flex flex-wrap gap-x-7 gap-y-2 pt-1 text-[0.8125rem] text-dark-subtle">
-              <li>Henkilövahinkojen ja paloriskien minimointi</li>
+              <li>Selkeä sopimus jokaiseen kohteeseen</li>
               <li>Säännölliset käynninaikaiset tarkastukset</li>
-              <li>Vakuutusyhtiöiden vaatimusten täyttö</li>
+              <li>Kunnossapito-ohjelma tarvittaessa</li>
             </ul>
           </div>
 
