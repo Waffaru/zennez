@@ -52,9 +52,9 @@ export const LIFECYCLE_STEPS: LifecycleStep[] = [
     num: '02',
     title: 'Muuntamohuolto sovitun katkon aikana',
     description:
-      'Huollamme muuntamon sähkönjakelulaitteistot yhden käyttökatkon aikana yhdessä sovitussa laajuudessa.',
+      'Huollamme muuntamon sähkönjakelulaitteistot yhden yhdessä sovitun käyttökatkon aikana.',
     procedureDetail:
-      'Asiakkaan kanssa suunnitellaan yhdessä muuntamohuollon laajuus ja tarkka käyttökatkon pituus. Samassa katkosikkunassa tehdään kytkinlaite-, katkaisija- ja maadoitusmittaustyöt.',
+      'Asiakkaan kanssa suunnitellaan yhdessä muuntamohuollon laajuus ja tarkka käyttökatkon pituus. Saman käyttökatkon aikana tehdään kytkinlaite-, katkaisija- ja maadoitusmittaustyöt.',
   },
   {
     num: '03',
@@ -99,10 +99,10 @@ export const CORE_SERVICES: ServiceItem[] = [
 
 export const DIAGNOSTIC_ITEMS: DiagnosticItem[] = [
   {
-    tag: '20 kV ja PJ katkaisijat',
+    tag: '20 kV:n ja PJ-katkaisijat',
     name: 'Merkkiriippumaton katkaisijahuolto',
     description:
-      'Varmistamme katkaisijoiden toiminnan merkkiriippumattomasti keskijännite- ja pienjännitetasossa. Jokaisesta huolletusta katkaisijasta toimitetaan kattava kunto- ja suosituspöytäkirja.',
+      'Varmistamme katkaisijoiden toiminnan merkkiriippumattomasti keskijännite- ja pienjännitetasolla. Jokaisesta huolletusta katkaisijasta toimitetaan kattava kunto- ja suosituspöytäkirja.',
   },
   {
     tag: 'Käynninaikainen mittaus',
@@ -117,10 +117,10 @@ export const DIAGNOSTIC_ITEMS: DiagnosticItem[] = [
       'Selvitämme loistehomäärän, kompensoinnin tarpeen, kuormitustason, jännitetasot, yliaallot sekä verkossa esiintyvät häiriöt ja laadimme korjaavat toimenpidesuositukset.',
   },
   {
-    tag: '20 kV kaapeloinnit',
+    tag: '20 kV:n kaapeloinnit',
     name: 'Keskijännitepäätteet ja jatkokset',
     description:
-      'Toteutamme 20 kV kaapelipäätteet, kaapelijatkokset, kaapelointityöt sekä kojeistojen, muuntajien ja pienjännitekeskusten uusinta- ja asennustyöt vaativiinkin kohteisiin.',
+      'Toteutamme 20 kV:n kaapelipäätteet, kaapelijatkokset, kaapelointityöt sekä kojeistojen, muuntajien ja pienjännitekeskusten uusinta- ja asennustyöt vaativiinkin kohteisiin.',
   },
 ];
 
@@ -128,17 +128,17 @@ export const PRINCIPLES: PrincipleItem[] = [
   {
     name: 'Yhden katkon taktiikka',
     description:
-      'Muuntamohuollossa pyrimme huoltamaan kaikki sähkönjakelulaitteistot yhden käyttökatkon aikana. Huollon laajuus ja tarkka käyttökatkon pituus suunnitellaan yhdessä asiakkaan kanssa.',
+      'Yhdistämme muuntamon kojeistojen, katkaisijoiden, kytkinlaitteiden ja maadoitusten huollot yhteen suunniteltuun seisokkiin, jotta tuotantokatko pysyy mahdollisimman lyhyenä.',
   },
   {
     name: 'Öljyanalyysin ennakointi',
     description:
-      'Muuntajaöljyanalyysillä saadaan kattavasti tietoa muuntajan sisäisestä tilasta ja havaitaan alkavat vikaantumiset ajoissa, jolloin kaasutuksesta johtuvat käyttökatkot minimoidaan.',
+      'Säännöllinen muuntajaöljyanalyysi paljastaa alkavat viat ja kulumisen ennen häiriöitä, mikä pidentää muuntajan käyttöikää ja vähentää odottamattomia käyttökatkoja.',
   },
   {
     name: 'Selkeä dokumentointi tarkastuksiin',
     description:
-      'Jokaisesta huolletusta laitteesta, suojarelekoestuksesta ja maadoitusmittauksesta toimitetaan kattava pöytäkirja tulevia määräaikaistarkastuksia ja kunnossapidon suunnittelua varten.',
+      'Jokaisesta huolletusta laitteesta, suojarelekoestuksesta ja maadoitusmittauksesta jää kattava kuntopöytäkirja tulevia määräaikaistarkastuksia ja kunnossapidon suunnittelua varten.',
   },
 ];
 
@@ -172,5 +172,5 @@ export const RFQ_SERVICES = [
   'Suojarelekoestus',
   'Kojeistouusinta',
   'Sähkökäytönjohto',
-  'Katkaisijat & lämpökuvaus',
+  'Katkaisijat ja lämpökuvaus',
 ] as const;

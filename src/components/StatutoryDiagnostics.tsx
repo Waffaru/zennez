@@ -16,7 +16,7 @@ export function StatutoryDiagnostics({
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div className="flex max-w-[680px] flex-col gap-2.5">
             <p className="text-xs font-semibold text-accent">
-              Sähköturvallisuuslaki 1135/2016, yli 1000 kVA ja 1000 V kohteet
+              Sähköturvallisuuslain mukainen käytönjohto
             </p>
             <h2 className="font-display text-[clamp(1.5625rem,2.4vw,2.25rem)] font-bold leading-[1.15] tracking-[-0.025em] text-ink">
               Lakisääteinen käytönjohto ja asiantuntijamittaukset

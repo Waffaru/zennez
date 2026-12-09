@@ -58,7 +58,7 @@ export function Footer() {
               <div className="flex flex-col gap-0.5">
                 <span className="font-semibold text-white">Aukioloajat</span>
                 <span className="text-dark-subtle">
-                  Ma–Pe 8.00–18.00, La 10.00–16.00, Su suljettu
+                  ma–pe 8.00–18.00, la 10.00–16.00, su suljettu
                 </span>
               </div>
             </div>

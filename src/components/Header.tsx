@@ -19,7 +19,7 @@ export function Header({ onRequestSurvey }: HeaderProps) {
           </p>
           <div className="flex w-full items-center justify-between gap-4 md:w-auto md:justify-end md:gap-6">
             <span className="hidden whitespace-nowrap text-dark-subtle sm:inline">
-              Ma–Pe 8–18, La 10–16
+              ma–pe 8–18, la 10–16
             </span>
             <a
               href="tel:+358444350401"
@@ -138,7 +138,7 @@ export function Header({ onRequestSurvey }: HeaderProps) {
                   href="tel:+358444350401"
                   className="text-center text-xs text-slate"
                 >
-                  Ma–Pe 8–18, La 10–16:{' '}
+                  ma–pe 8–18, la 10–16:{' '}
                   <span className="font-mono font-semibold text-ink">
                     044 435 0401
                   </span>

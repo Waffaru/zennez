@@ -29,7 +29,7 @@ const CREDENTIALS: CredentialItem[] = [
     label: 'Sähköpätevyys S1',
     src: '/logos/s1-badge.svg',
     alt: 'Sähköpätevyys S1',
-    title: 'Sähköpätevyys S1 — Kaikki sähkö- ja käyttötöiden oikeudet',
+    title: 'Sähköpätevyys S1 — Kaikki sähkö- ja käyttötyöt',
     sizeClass: 'h-8 w-8',
   },
   {
